@@ -4,6 +4,8 @@ import Link from "next/link";
 import { Facebook, Instagram, Linkedin, Phone, Mail, MapPin } from "lucide-react";
 import { SiTiktok } from "react-icons/si"; // TikTok icon
 import Logo from "@/components/Logo";
+import Logo from "./Logo";
+
 
 export default function Footer() {
   return (
