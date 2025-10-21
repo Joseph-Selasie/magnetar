@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { Facebook, Instagram, Linkedin, Phone, Mail, MapPin } from "lucide-react";
 import { SiTiktok } from "react-icons/si"; // TikTok icon
+
 import Logo from "@/components/Logo";
-import Logo from "./Logo";
 
 
 export default function Footer() {
@@ -30,13 +30,10 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="relative group bg-primary-100 text-primary-600 rounded-full p-3 shadow-sm 
-                           transition-all duration-300 ease-out transform hover:scale-110 hover:rotate-3 hover:shadow-lg 
-                           hover:text-white overflow-hidden"
+                           transition-all duration-300 ease-out transform hover:scale-110 hover:rotate-6 hover:shadow-lg 
+                          overflow-hidden"
               >
-                <span
-                  className="absolute inset-0 rounded-full bg-blue-500 opacity-0 group-hover:opacity-100 
-                             scale-0 group-hover:scale-150 transition-transform duration-500 ease-out"
-                ></span>
+              
                 <Facebook className="h-5 w-5 relative z-10" />
               </a>
 
@@ -46,13 +43,10 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="relative group bg-primary-100 text-primary-600 rounded-full p-3 shadow-sm 
-                           transition-all duration-300 ease-out transform hover:scale-110 hover:-rotate-3 hover:shadow-lg 
-                           hover:text-white overflow-hidden"
+                           transition-all duration-300 ease-out transform hover:scale-110 hover:rotate-6 hover:shadow-lg 
+                          overflow-hidden"
               >
-                <span
-                  className="absolute inset-0 rounded-full bg-gradient-to-tr from-pink-500 via-red-500 to-yellow-500 
-                             opacity-0 group-hover:opacity-100 "
-                ></span>
+               
                 <Instagram className="h-5 w-5 relative z-10" />
               </a>
 
@@ -63,12 +57,9 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="relative group bg-primary-100 text-primary-600 rounded-full p-3 shadow-sm 
                            transition-all duration-300 ease-out transform hover:scale-110 hover:rotate-6 hover:shadow-lg 
-                           hover:text-white overflow-hidden"
+                          overflow-hidden"
               >
-                <span
-                  className="absolute inset-0 rounded-full bg-gradient-to-r from-cyan-500 via-pink-500 to-gray-900 
-                             opacity-0 group-hover:opacity-100 group-hover:animate-pulse"
-                ></span>
+                
                 <SiTiktok className="h-5 w-5 relative z-10" />
               </a>
             </div>
@@ -121,13 +112,13 @@ export default function Footer() {
             © {new Date().getFullYear()} Magnetar. All rights reserved.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
-            <a href="#" className="text-gray-600 hover:text-primary-600 text-sm transition-colors">
+            <a href="#" className="text-gray-600 hover:text-primary-600 text-sm ">
               Privacy Policy
             </a>
-            <a href="#" className="text-gray-600 hover:text-primary-600 text-sm transition-colors">
+            <a href="#" className="text-gray-600 hover:text-primary-600 text-sm ">
               Terms of Service
             </a>
-            <a href="#" className="text-gray-600 hover:text-primary-600 text-sm transition-colors">
+            <a href="#" className="text-gray-600 hover:text-primary-600 text-sm ">
               Cookie Policy
             </a>
           </div>
